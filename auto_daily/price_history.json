@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-07",
-    "spotPrice": 4152.67,
-    "dayHigh": 4197.8,
-    "dayLow": 4180.2,
-    "closePrice": 4152.67,
-    "dxy": 101.966,
-    "usdCny": 7.28
-  },
-  {
     "date": "2026-10-08",
     "spotPrice": 4129.75,
     "dayHigh": 4159.7,
@@ -537,6 +528,15 @@
     "dayLow": 3760.5,
     "closePrice": 3756.94,
     "dxy": 104.786,
+    "usdCny": 7.28
+  },
+  {
+    "date": "2026-12-10",
+    "spotPrice": 3770.71,
+    "dayHigh": 3867.1,
+    "dayLow": 3777.1,
+    "closePrice": 3770.71,
+    "dxy": 104.806,
     "usdCny": 7.28
   }
 ]
